@@ -13,7 +13,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown('<div class="hero"><h1>♻️EcoSort</h1><p>       Sorting waste minus the guessing</p></div>', unsafe_allow_html=True)
+st.markdown('<div class="hero"><h1>♻️EcoSort</h3><p>Sorting waste minus the guessing</h3></div>', unsafe_allow_html=True)
 st.write("Take a photo or upload one clear image of a single waste item. The model will predict its material category and suggest a responsible next step.")
 
 @st.cache_resource(show_spinner="Loading the waste-recognition AI model (first run may take a few minutes)...")
