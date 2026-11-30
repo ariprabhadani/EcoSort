@@ -3,7 +3,7 @@ from PIL import Image
 from transformers import pipeline
 import torch
 
-st.set_page_config(page_title="EcoSort AI", page_icon="♻️", layout="wide")
+st.set_page_config(page_title="EcoSort", page_icon="♻️", layout="wide")
 
 st.markdown("""
 <style>
@@ -13,7 +13,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown('<div class="hero"><h1>♻️EcoSort AI</h1><p>Sorting waste minus the guessing</p></div>', unsafe_allow_html=True)
+st.markdown('<div class="hero"><h1>♻️ EcoSort ♻️</h1><p>Sorting waste minus the guessing</p></div>', unsafe_allow_html=True)
 st.write("Take a photo or upload one clear image of a single waste item. The model will predict its material category and suggest a responsible next step.")
 
 @st.cache_resource(show_spinner="Loading the waste-recognition AI model (first run may take a few minutes)...")
