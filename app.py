@@ -177,5 +177,6 @@ with st.expander("How EcoSort AI works"):
     2. **Pre-processing:** the image is prepared for the image-classification model.
     3. **AI Prediction:** trained model predicts the waste category.
     4. **Disposal Guide:** the corresponding disposal guide is shown.
+    5. **Human check:** uncertain predictions with <75 percent surety are flagged.
     """)
 st.caption("It checks one main item per photo, can make mistakes, and does not replace local municipal waste rules.")
